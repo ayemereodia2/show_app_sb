@@ -1,4 +1,4 @@
-# Transactions App (Take-Home Assessment)
+# Transactions App
 
 A simple iOS app that displays a list of transactions and allows the user to view transaction details.
 
@@ -52,7 +52,7 @@ Domain/
   Models/
   - Transaction.swift
   - TransactionType.swift
-  - Money.swift (if used)
+  - Money.swift
 
 UseCases/
 - GetTransactionsUseCase.swift 
@@ -76,7 +76,7 @@ Formatting/
 - DateFormatter+Extensions.swift
 
 UIComponents/
-- ToolTipView.swift (if shared)
+- ToolTipView.swift 
 
 Tests/
 DataTests/
